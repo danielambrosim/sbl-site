@@ -68,6 +68,8 @@ p { margin: 0 0 1em; }
 .nav__menu { display: flex; align-items: center; gap: 2rem; }
 .nav__menu a:not(.btn) { text-decoration: none; color: var(--secondary); font-weight: 700; font-size: .93rem; padding: .5rem 0; transition: color .2s; }
 .nav__menu a:not(.btn):hover { color: var(--accent); }
+.nav__menu .nav__login { display: inline-flex; align-items: center; gap: .45rem; color: var(--primary); }
+.nav__menu .nav__login .ic { width: 16px; height: 16px; }
 .nav__toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); cursor: pointer; padding: 12px 11px; flex-direction: column; justify-content: space-between; }
 .nav__toggle span { height: 2px; background: var(--primary); border-radius: 2px; }
 
